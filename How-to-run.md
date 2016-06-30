@@ -1,4 +1,4 @@
-# How to run Hemma on a raspberry pi with Raspbian 
+# How to run Hemma on a Raspberry pi with Raspbian 
 
 Hemma is dependent of the following Python modules pyserial, passlib, web.py, and python-jose
 
