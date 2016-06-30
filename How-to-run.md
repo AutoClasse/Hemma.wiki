@@ -31,6 +31,7 @@ Then clone with
 `git clone https://github.com/AutoClasse/Hemma.git`
 
 Now we we have to create a database this is done with the Python script gentables.py.
+
 `python gentables.py`
 
 We need to tell Hemma where the mySensor serial gateway can be found. 
@@ -41,13 +42,16 @@ SERIAL_PORT = "/dev/ttyACM0"
 When you editing the file hemmaconfig.py you can also change the JWT_KEY to some random string.
 
 now we can start Hemma with the following command
+
 `python hemma.py&`
 
 check the log file gateway.log the commands recived by the gateway will be printed in the log file if the serial port is correct configured.
 
 To be able to log in to the web page we need to create a user this is done by
+
 `python adduser.py username password`
 
 Start the webserver with the following command:
+
 `python hemmaweb.py&`
 
