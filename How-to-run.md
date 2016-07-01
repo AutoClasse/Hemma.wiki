@@ -30,13 +30,13 @@ Then clone with
 
 `git clone https://github.com/AutoClasse/Hemma.git`
 
-Now we we have to create a database this is done with the Python script gentables.py.
+Now we have to create a database this is done with the Python script gentables.py.
 
 `python gentables.py`
 
 We need to tell Hemma where the mySensor serial gateway can be found. 
-This is done by editing the SERIAL_PORT variabel in the file hemmaconfig.py
-If you use a Arduino connected by an USB cable the serial interface will most likly appers as "/dev/ttyAMA0"
+This is done by editing the SERIAL_PORT variable in the file hemmaconfig.py
+If you use a Arduino connected by an USB cable the serial interface will most likely appears as "/dev/ttyACM0"
 SERIAL_PORT = "/dev/ttyACM0"
 
 When you editing the file hemmaconfig.py you can also change the JWT_KEY to some random string.
